@@ -76,10 +76,11 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 40px;min-height:60vh}
 .banner .bn-in h1{color:#fff;font-size:clamp(28px,6vw,44px)}
 .banner .bn-in .small{color:#cfe0f1}
 .banner .mark{position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);width:90px;opacity:.9;z-index:1}
-.overlap{margin-top:-6px;position:relative;z-index:3}
+.overlap{margin-top:22px;position:relative;z-index:3}
 .split{display:grid;gap:16px;grid-template-columns:1fr}
 @media(min-width:860px){.split{grid-template-columns:1.6fr 1fr}.banner{height:280px}}
 .give-card{position:sticky;top:76px}
+.split>.stack>div>.section-head{margin-top:4px}
 .give-card .btn-give{width:100%;margin-top:14px}
 .roster{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
 .pcard{background:#fff;border-radius:14px;box-shadow:var(--shadow);text-decoration:none;color:inherit;padding:14px 12px;text-align:center}

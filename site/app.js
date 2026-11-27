@@ -223,7 +223,7 @@
       '<div class="split section overlap">' +
       '<div class="stack" style="margin:0">' +
       (g.blurb ? '<div class="card"><p style="margin:0;white-space:pre-line">' + h(g.blurb) + '</p></div>' : '') +
-      '<div><div class="section-head"><h2>The Pack</h2><span class="small">Tap a name to give in their honor</span></div>' +
+      '<div><div class="section-head"><h2>Meet the Pack</h2><span class="small">Tap a name to give in their honor</span></div>' +
       (d.players.length ? '<div class="roster">' + d.players.map(p =>
         '<a class="pcard" href="?p=' + encodeURIComponent(p.id) + '">' + avatar(p.photo, p.name) +
         '<div class="nm">' + h(p.name) + '</div><div class="jr">' + (p.jersey ? '#' + h(p.jersey) : '&nbsp;') + '</div>' +
